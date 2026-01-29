@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Home</title>
+        <link href="../css/home.css" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    </head>
+    <body>
+        <nav class="navbar">
+            <ul>
+                <li><a href="login.html">Login</a></li>
+                <li><a href="#"><i class="fa-regular fa-circle-user user-icon" id="openProfile"></i></a></li>
+            </ul>
+        </nav>
+        <!-- MODAL PROFILE -->
+<div class="modal" id="profileModal">
+  <div class="modal-content profile-modal">
+
+    <span class="close">&times;</span>
+
+    <div class="profile-header">
+      <i class="fa-regular fa-circle-user profile-avatar"></i>
+      <h3>Gabriel</h3>
+      <p>gabriel@gmail.com</p>
+    </div>
+
+    <div class="profile-actions">
+      <button>
+        <i class="fa-solid fa-user"></i>
+        My Profile
+      </button>
+
+      <button>
+        <i class="fa-solid fa-gear"></i>
+        Settings
+      </button>
+
+      <button class="logout">
+        <i class="fa-solid fa-right-from-bracket"></i>
+        Logout
+      </button>
+    </div>
+
+  </div>
+</div>
+        <script defer type="module" src="../js/home.js"></script>
+    </body>
+</html>

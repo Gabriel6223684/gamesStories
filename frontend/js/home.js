@@ -1,17 +1,15 @@
-const profileModal = document.getElementById("profileModal");
-const openProfile = document.getElementById("openProfile");
-const closeProfile = document.querySelector(".close");
-
-openProfile.onclick = () => {
-  profileModal.style.display = "flex";
-};
-
-closeProfile.onclick = () => {
-  profileModal.style.display = "none";
-};
-
-window.onclick = (e) => {
-  if (e.target === profileModal) {
-    profileModal.style.display = "none";
+document.addEventListener("DOMContentLoaded", () => {
+  const savedTheme = localStorage.getItem("theme");
+  if (savedTheme === "dark") {
+    document.body.classList.add("dark");
   }
-};
+
+  const btn = document.getElementById("toggleTheme");
+  btn.addEventListener("click", () => {
+    document.body.classList.toggle("dark");
+    localStorage.setItem(
+      "theme",
+      document.body.classList.contains("dark") ? "dark" : "light"
+    );
+  });
+});

@@ -1,23 +1,21 @@
-document.addEventListener("DOMContentLoaded", () => {
-    const btnTheme = document.getElementById("toggleTheme");
+const btn = document.getElementById('toggleTheme');
+const body = document.body;
 
-    if (!btnTheme) {
-        console.warn("Botão de tema não encontrado");
-        return;
+// 1. Ao carregar a página, verifica se já existe uma preferência salva
+const temaSalvo = localStorage.getItem('tema');
+
+if (temaSalvo === 'dark') {
+    body.classList.add('dark-mode');
+}
+
+// 2. Evento de clique para alternar e salvar a preferência
+btn.addEventListener('click', () => {
+    body.classList.toggle('dark-mode');
+
+    // 3. Verifica se a classe está ativa e salva no localStorage
+    if (body.classList.contains('dark-mode')) {
+        localStorage.setItem('tema', 'dark');
+    } else {
+        localStorage.setItem('tema', 'light');
     }
-
-    // carrega tema salvo
-    const savedTheme = localStorage.getItem("theme");
-    if (savedTheme) {
-        document.documentElement.setAttribute("data-theme", savedTheme);
-    }
-
-    // clique
-    btnTheme.addEventListener("click", () => {
-        const currentTheme = document.documentElement.getAttribute("data-theme");
-
-        const newTheme = currentTheme === "dark" ? "light" : "dark";
-        document.documentElement.setAttribute("data-theme", newTheme);
-        localStorage.setItem("theme", newTheme);
-    });
 });

@@ -1,4 +1,68 @@
-body.dark {
-  background: #121212;
-  color: #fff;
+/* Estilos Padrão (Modo Claro) */
+body {
+    background-color: #ffffff;
+    color: #333333;
+    font-family: sans-serif;
+    transition: background-color 0.5s, color 0.5s; /* Suaviza a transição */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+button {
+    padding: 15px 30px;
+    font-size: 16px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    background-color: #007bff;
+    color: white;
+}
+
+/* Estilos para o Modo Escuro */
+body.dark-mode {
+    background-color: #121212;
+    color: #ffffff;
+}
+
+body.dark-mode button {
+    background-color: #f1c40f;
+    color: #333;
+}
+
+/* 1. Remova ou ajuste o body */
+body {
+    margin: 0;
+    padding: 0;
+    /* Remova as linhas de display: flex, justify-content e align-items daqui */
+    min-height: 100vh; 
+    transition: background-color 0.5s, color 0.5s;
+}
+
+/* 2. Fixe a navbar no topo */
+.navbar {
+    position: fixed; /* Mantém ela presa no topo mesmo ao rolar a página */
+    top: 0;
+    left: 0;
+    width: 100%; /* Ocupa toda a largura */
+    padding: 10px 20px;
+    z-index: 1000; /* Garante que ela fique acima de outros elementos */
+}
+
+/* 3. Ajuste a lista interna da navbar */
+.navbar ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 20px; /* Espaço entre os itens */
+    justify-content: flex-start; /* Alinha os itens à esquerda */
+    align-items: center;
+}
+
+/* 4. Dê um espaço no topo do conteúdo para a navbar não cobrir nada */
+body {
+    padding-top: 60px; 
 }

@@ -1,0 +1,28 @@
+{
+  "name": "apiesstores",
+  "version": "1.0.0",
+  "description": "App gerenciador de futuros downloads",
+  "homepage": "https://github.com/Gabriel6223684/ApiesStores#readme",
+  "bugs": {
+    "url": "https://github.com/Gabriel6223684/ApiesStores/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Gabriel6223684/ApiesStores.git"
+  },
+  "license": "MIT",
+  "author": "Gabriel Luiz Da Silva",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "npm run test",
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@capacitor/android": "^8.4.1",
+    "@capacitor/cli": "^8.4.1",
+    "@capacitor/core": "^8.4.1",
+    "express": "^5.2.1",
+    "express-builder": "^1.0.0"
+  }
+}

@@ -16,7 +16,8 @@
   "main": "index.js",
   "scripts": {
     "test": "npm run test",
-    "start": "node index.js"
+    "start": "node index.js",
+    "generate-assets": "capacitor-assets generate --android"
   },
   "dependencies": {
     "@capacitor/android": "^8.4.1",
@@ -24,5 +25,8 @@
     "@capacitor/core": "^8.4.1",
     "express": "^5.2.1",
     "express-builder": "^1.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^3.0.5"
   }
 }
